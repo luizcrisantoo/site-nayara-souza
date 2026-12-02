@@ -1,0 +1,9 @@
+/* Paleta da Dra. Nayara: grafite e dourado da logo NS */
+:root {
+  --brand: #3a3633; --brand-strong: #2b2826; --brand-deep: #1f1d1b; --gold: #e8d3a6; --accent: #b89252; --wine: #151312; --wine-deep: #0d0c0b;
+  --bg-1: #faf9f7; --bg-2: #f3f1ed; --bg-3: #e6e2da; --bg-4: #2b2826; --bg-5: #252220; --bg-6: #1f1d1b; --bg-7: #141211;
+  --text: #1f1d1b; --text-muted: #55504b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e2ddd4; --line: #e8e4dd;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
